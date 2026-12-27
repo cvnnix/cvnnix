@@ -10,6 +10,6 @@ Previously, I was a quantitative risk analyst at **USAA**, where I worked on mac
 
 Technically fluent in Python, R, SQL, Julia, C/C++, Stata, Matlab, Snowflake, Tableau and Power BI, with experience in Bayesian inference, econometrics, deep learning and simulation.
 
-Outside of school, I play piano and violin, go to the gym, and love reading Alexandre Dumas.
+Outside of school, I play piano and violin, go to the gym, and love reading.
 
 [Website](https://cvnnix.github.io) | [LinkedIn](https://www.linkedin.com/in/connie-kang-n1) | [Email](mailto:connie.l.kang@vanderbilt.edu)
